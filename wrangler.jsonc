@@ -26,7 +26,10 @@
   },
   "r2_buckets": [
     { "binding": "MEDIA_BUCKET", "bucket_name": "rin-blog-media" }
-  ]
+  ],
+  "triggers": {
+    "crons": ["0 */8 * * *"]
+  }
   // Optional Cloudflare Free/Paid enhancements (uncomment as needed, or bind in Dashboard):
   // "r2_buckets": [
   //   // Media storage bucket (serve via separate origin e.g. media.example.com or /blob/*):
@@ -51,7 +54,4 @@
   // "analytics_engine_datasets": [
   //   { "binding": "ANALYTICS_ENGINE", "dataset": "rin_analytics" }
   // ],
-  // "triggers": {
-  //   "crons": ["*/20 * * * *"]
-  // }
 }
